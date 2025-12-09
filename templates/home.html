@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Concrete Strength Projections (measurments in KG)</title>
+</head>
+<body>
+    <h1>Concrete Strength Projections (measurments in KG)</h1>
+    <form action="/predict" method="POST">
+        <label for="Cement">Amount of Cement used:</label>
+        <input type="text" name="Cement" required><br>
+        <label for="Blast Furnace Slag">Amount of Blast Furnace Slag used:</label>
+        <input type="text" name="Blast Furnace Slag" required><br>
+        <label for="Fly Ash">Amount of Fly Ash used:</label>
+        <input type="text" name="Fly Ash" required><br>
+        <label for="Water">Amount of Water used:</label>
+        <input type="text" name="Water" required><br>
+        <label for="Superplasticizer">Amount of Superplasticizer used:</label>
+        <input type="text" name="Superplasticizer" required><br>
+        <label for="Coarse Aggregate">Amount of Coarse Aggregate used:</label>
+        <input type="text" name="Coarse Aggregate" required><br>
+        <label for="Fine Aggregate">Amount of Fine Aggregate used:</label>
+        <input type="text" name="Fine Aggregate" required><br>
+        <label for="Age">Age of Concrete (in days):</label>
+        <input type="text" name="Age" required><br>
+        <button type="submit">Predict</button>
+    </form>
+
+<!-- 	Cement	Blast Furnace Slag	Fly Ash	Water	Superplasticizer	Coarse Aggregate	Fine Aggregate	Age -->
+
+    {% if prediction_test %}
+        <h2>{{ prediction_test }}</h2>
+    {% endif %}
+</body>
+</html>
